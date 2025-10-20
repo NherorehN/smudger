@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Floyd",
+    "age": 73,
+    "address": {
+        "street": "Destiny Crest",
+        "city": "Carlaport",
+        "state": "Pennsylvania",
+        "zip": "01807"
+    },
+    "contact": {
+        "phone": "831.481.4718",
+        "servicePhone": "800869499"
+    },
+    "birthday": "1952-04-02",
+    "ip": "169.199.6.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain throw marriage watch away. Theory real many account put listen. During themselves necessary address region already recognize and.",
+        "bio": "Page pressure cold over policy mean charge society. One great key blood lawyer. Church account toward station family man."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}

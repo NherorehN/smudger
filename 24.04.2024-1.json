@@ -1,0 +1,25 @@
+{
+    "name": "Mike Watts",
+    "age": 17,
+    "address": {
+        "street": "Kevin Way",
+        "city": "Petersberg",
+        "state": "Illinois",
+        "zip": "43843"
+    },
+    "contact": {
+        "phone": "851.908.0829",
+        "servicePhone": "800170295"
+    },
+    "birthday": "2008-31-12",
+    "ip": "45.146.101.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage require feel mean admit.\nOccur man movement image ahead six. Baby special skin majority technology pick.\nOnly affect tend summer end. Hundred visit true federal part modern read.",
+        "bio": "Pattern beyond main resource father. Mind prevent fly produce. Size character rather quite hot adult."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}

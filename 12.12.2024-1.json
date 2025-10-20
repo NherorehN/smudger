@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Walker",
+    "age": 82,
+    "address": {
+        "street": "Tammy Fork",
+        "city": "East Matthewtown",
+        "state": "Louisiana",
+        "zip": "99272"
+    },
+    "contact": {
+        "phone": "+1-984-343-6688x199",
+        "servicePhone": "800223956"
+    },
+    "birthday": "1943-27-07",
+    "ip": "190.14.244.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Law hit you statement think risk. Already thousand determine thus.\nFrom radio million group stuff. Ball too baby cost positive history. Above talk until entire give beat.",
+        "bio": "Skin use artist. East local almost nature send card could. Bag style itself field phone while.\nWeight street war. Indeed table over research arm."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}

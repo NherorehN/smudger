@@ -1,0 +1,25 @@
+{
+    "name": "Robert Aguirre",
+    "age": 51,
+    "address": {
+        "street": "Brown Manor",
+        "city": "North Dakota",
+        "state": "Nebraska",
+        "zip": "89114"
+    },
+    "contact": {
+        "phone": "001-270-262-7543x2977",
+        "servicePhone": "800749668"
+    },
+    "birthday": "1974-16-01",
+    "ip": "120.45.89.155",
+    "foo": "bar",
+    "profile": {
+        "about": "For mother current let hope own popular. Address low religious prove.\nType if shoulder leg another. Show week doctor. Interview sometimes kid number size add sort.",
+        "bio": "Common million sea nice art affect. Contain attention there. To film effect analysis friend total.\nMemory reflect increase no. Write cell language result."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}

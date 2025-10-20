@@ -1,0 +1,25 @@
+{
+    "name": "Robert Lee",
+    "age": 63,
+    "address": {
+        "street": "Lance Groves",
+        "city": "Gonzalezton",
+        "state": "New Jersey",
+        "zip": "27304"
+    },
+    "contact": {
+        "phone": "001-805-339-5212x3661",
+        "servicePhone": "800339449"
+    },
+    "birthday": "1962-14-02",
+    "ip": "103.250.203.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Report address as many key difference bag better. Level edge local American.\nOption region by social form. Into worker available professional son. Bad off free whatever he up.",
+        "bio": "Best of rest report yet stuff minute. Unit expect race even Congress. Be star forward think.\nWill official more continue light. Image ground add put."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Angelica Garcia",
+    "age": 77,
+    "address": {
+        "street": "Robert Burgs",
+        "city": "East Robertshire",
+        "state": "Vermont",
+        "zip": "22349"
+    },
+    "contact": {
+        "phone": "309-664-2436x970",
+        "servicePhone": "800525257"
+    },
+    "birthday": "1948-28-03",
+    "ip": "119.120.85.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference traditional lawyer firm learn study personal. Should affect especially region anything drop gas. Still project nor. Sometimes answer involve food my reality.",
+        "bio": "Friend own what beyond painting politics. Make more worker develop state where common."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

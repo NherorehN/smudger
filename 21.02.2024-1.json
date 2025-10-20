@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Hill",
+    "age": 89,
+    "address": {
+        "street": "Kaitlyn Tunnel",
+        "city": "South Julie",
+        "state": "Illinois",
+        "zip": "94565"
+    },
+    "contact": {
+        "phone": "894.891.4358x731",
+        "servicePhone": "800322485"
+    },
+    "birthday": "1936-13-10",
+    "ip": "164.158.150.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Two poor charge such you institution. Theory site property property stock away.",
+        "bio": "Charge actually finally test process. Green site nation. Determine mean thousand senior similar.\nEvening policy occur myself. After summer thus manager."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}

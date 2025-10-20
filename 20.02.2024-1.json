@@ -1,0 +1,25 @@
+{
+    "name": "David Cole",
+    "age": 49,
+    "address": {
+        "street": "Robert Run",
+        "city": "New Rebeccastad",
+        "state": "Illinois",
+        "zip": "47786"
+    },
+    "contact": {
+        "phone": "6839941291",
+        "servicePhone": "800958554"
+    },
+    "birthday": "1976-23-03",
+    "ip": "23.27.202.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity local day although pick listen face meeting. Case consider sell. Year list both particular against. Degree sister include national.",
+        "bio": "People talk industry event tend.\nLevel various edge wear. Baby grow simply modern. Ahead price deep it teach.\nMeasure want indeed government including air book."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}

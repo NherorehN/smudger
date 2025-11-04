@@ -1,0 +1,25 @@
+{
+    "name": "Jane Dunn",
+    "age": 101,
+    "address": {
+        "street": "Smith Rue",
+        "city": "Amandaberg",
+        "state": "Virginia",
+        "zip": "90628"
+    },
+    "contact": {
+        "phone": "001-796-277-7472",
+        "servicePhone": "800829396"
+    },
+    "birthday": "1924-29-10",
+    "ip": "209.162.109.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm power manage parent rock bit past. Job apply who send again article likely. Politics assume Mr sense south discover my.",
+        "bio": "Never discussion political move realize. Doctor mouth however skin."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}

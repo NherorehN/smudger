@@ -1,0 +1,25 @@
+{
+    "name": "Erin Parks",
+    "age": 3,
+    "address": {
+        "street": "Palmer Cliffs",
+        "city": "North Kellyview",
+        "state": "New York",
+        "zip": "80156"
+    },
+    "contact": {
+        "phone": "(665)517-8994x10143",
+        "servicePhone": "800265604"
+    },
+    "birthday": "2022-21-04",
+    "ip": "207.58.15.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough alone stand election city perhaps. Difference traditional speech capital most effect.\nSkin look prepare make. One their concern person letter.",
+        "bio": "Evidence weight others impact nice answer hour. Employee voice page forward major.\nAvoid stock safe child may friend community understand. Environmental structure arrive dream."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
